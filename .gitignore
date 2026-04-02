@@ -10,6 +10,11 @@
 # cache files
 *pyc
 
+*csv
+*png
+*svg
+*xls
+
 # input output folders
 raw_data/
 python_results/
